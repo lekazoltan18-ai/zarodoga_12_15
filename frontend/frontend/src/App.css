@@ -1,0 +1,288 @@
+@import url('https://googleapis.com');
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scrollbar-gutter: stable;
+  overflow-y: scroll;
+}
+
+body {
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  margin: 0;
+  padding: 0;
+  background-color: #000833;
+}
+
+h1, h2, h3, .ido-jelzo, .jatekos-doboz strong, .menu-gomb, .inditas-gomb, .ujra-gomb, .kovetkezo-gomb {
+  font-family: 'Chakra Petch', sans-serif;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+.oldal-hatter {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 40px 24px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.kontener {
+  background: linear-gradient(160deg, rgba(0, 16, 90, 0.92), rgba(0, 8, 51, 0.95));
+  backdrop-filter: blur(10px);
+  border: 2px solid #00a8ff;
+  padding: 2.5rem;
+  border-radius: 16px;
+  box-shadow: 0 0 35px rgba(0, 168, 255, 0.35), inset 0 0 25px rgba(0, 119, 255, 0.2);
+  width: 95%;
+  max-width: 920px;
+  text-align: center;
+}
+
+/* --- FELSO MENU --- */
+.menu-sav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 1.8rem;
+  padding-bottom: 1.2rem;
+  border-bottom: 1px solid rgba(0, 212, 255, 0.35);
+}
+
+.menu-gomb {
+  padding: 10px 18px;
+  border: 2px solid #0055d4;
+  background-color: #000c40;
+  color: #e0f7ff;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.95rem;
+  transition: all 0.25s;
+}
+
+.menu-gomb:hover {
+  background-color: #002884;
+  border-color: #00d4ff;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.45);
+}
+
+.menu-gomb.aktiv {
+  background: linear-gradient(90deg, #00f0ff, #4361ee);
+  color: #04071a;
+  border-color: #00f0ff;
+  box-shadow: 0 0 15px rgba(0, 240, 255, 0.5);
+}
+
+.fooldal-gomb {
+  border-color: #00a8ff;
+  color: #ffffff;
+}
+
+/* --- UDVOZLO KEPERNYO --- */
+.udvozlo-fejlec {
+  margin-bottom: 2rem;
+}
+
+.focilabda-jelveny {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 82px;
+  height: 82px;
+  background: radial-gradient(circle, #0055d4, #000c40);
+  border: 3px solid #00d4ff;
+  border-radius: 50%;
+  overflow: hidden;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 0 25px rgba(0, 212, 255, 0.65);
+}
+
+.bl-logo-kep {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.udvozlo-fejlec h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2.3rem;
+  color: #ffffff;
+  text-shadow: 0 0 15px rgba(0, 212, 255, 0.6);
+  letter-spacing: 1.5px;
+}
+
+.udvozlo-leiras {
+  font-size: 1.02rem;
+  color: #b8e8ff;
+  max-width: 560px;
+  margin: 0 auto;
+  line-height: 1.5;
+}
+
+.jatekmod-kartyak {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  text-align: left;
+}
+
+.jatekmod-kartya {
+  background: linear-gradient(145deg, #001875 0%, #000c45 100%);
+  border: 2px solid #0066ff;
+  border-radius: 14px;
+  padding: 22px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.jatekmod-kartya:hover {
+  border-color: #00e5ff;
+  transform: translateY(-4px);
+  box-shadow: 0 8px 25px rgba(0, 212, 255, 0.4);
+}
+
+.kartya-teteje {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.kartya-ikon {
+  font-size: 1.8rem;
+}
+
+.kartya-ikon-kep {
+  width: 36px !important;
+  height: 36px !important;
+  max-width: 36px !important;
+  max-height: 36px !important;
+  object-fit: contain;
+  display: block;
+  flex-shrink: 0;
+}
+
+.ido-cimke {
+  background-color: #000833;
+  color: #00e5ff;
+  padding: 4px 10px;
+  border-radius: 20px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  border: 1px solid #0077ff;
+}
+
+.jatekmod-kartya h3 {
+  margin: 0 0 8px 0;
+  color: #ffffff;
+  font-size: 1.35rem;
+}
+
+.jatekmod-kartya p {
+  margin: 0 0 18px 0;
+  color: #d6f3ff;
+  font-size: 0.94rem;
+  line-height: 1.45;
+  flex-grow: 1;
+}
+
+.inditas-gomb {
+  width: 100%;
+  padding: 11px 16px;
+  background: linear-gradient(90deg, #4361ee, #00f0ff);
+  color: #04071a;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.jatekmod-kartya:hover .inditas-gomb {
+  background: linear-gradient(90deg, #00f0ff, #9d4edd);
+  color: #ffffff;
+}
+
+/* --- KOZOS JATEK ELEMEK --- */
+.info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+  font-size: 0.98rem;
+  color: #b8e8ff;
+}
+
+.ido-jelzo {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: #000833;
+  border: 2px solid #00d4ff;
+  color: #00e5ff;
+  padding: 5px 14px;
+  border-radius: 20px;
+  font-weight: 700;
+  box-shadow: 0 0 12px rgba(0, 212, 255, 0.35);
+}
+
+
+.ido-jelzo.surgos {
+  background: linear-gradient(90deg, #8b0000, #ff1e56);
+  border-color: #ff758f;
+  color: #ffffff;
+  box-shadow: 0 0 15px rgba(255, 30, 86, 0.6);
+  animation: villogas 0.8s infinite;
+}
+
+@keyframes villogas {
+  50% { opacity: 0.6; }
+}
+
+.pont-szoveg {
+  font-size: 1.2rem;
+}
+
+.ujra-gomb, .kovetkezo-gomb {
+  margin-top: 1.5rem;
+  padding: 12px 26px;
+  font-size: 1.05rem;
+  background: linear-gradient(90deg, #4361ee, #00f0ff);
+  color: #04071a;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 700;
+  box-shadow: 0 4px 15px rgba(0, 240, 255, 0.35);
+}
+
+.ujra-gomb:hover, .kovetkezo-gomb:hover {
+  background: linear-gradient(90deg, #7b2cbf, #00f0ff);
+  color: #ffffff;
+}
+
+.kovetkezo-sor {
+  display: flex;
+  justify-content: flex-end;
+}

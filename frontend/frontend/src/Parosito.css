@@ -1,0 +1,122 @@
+.parosito-terulet {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 1.5rem;
+}
+
+.oszlop {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.huzhato-kartya-kepes {
+  background: linear-gradient(90deg, #0044cc, #0088ff);
+  color: #ffffff;
+  padding: 10px 16px;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.45);
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 14px;
+  font-size: 1.05rem;
+  min-height: 64px;
+  border: 2px solid #00e5ff;
+}
+
+.huzhato-kartya-kepes:active {
+  cursor: grabbing;
+}
+
+.jatekos-avatar {
+  width: 52px !important;
+  height: 52px !important;
+  max-width: 52px !important;
+  max-height: 52px !important;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center 5%;
+  border: 2px solid #ffffff;
+  flex-shrink: 0;
+}
+
+.jatekos-ikon {
+  font-size: 1.5rem;
+  width: 44px;
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.cel-zona {
+  background-color: #000c40;
+  border: 2px dashed #0077ff;
+  padding: 12px 16px;
+  border-radius: 10px;
+  min-height: 64px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.25s;
+}
+
+.cel-zona.kesz {
+  background: linear-gradient(135deg, #00382e 0%, #00897b 100%);
+  border: 2px solid #00f5d4;
+  box-shadow: 0 0 18px rgba(0, 245, 212, 0.35);
+}
+
+.klub-fejlec {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  font-size: 1.08rem;
+}
+
+.klub-logo-kep {
+  width: 34px !important;
+  height: 34px !important;
+  max-width: 34px !important;
+  max-height: 34px !important;
+  object-fit: contain;
+  display: inline-block;
+  flex-shrink: 0;
+}
+
+.helyorzo {
+  font-size: 0.85rem;
+  color: #00d4ff;
+  margin-top: 4px;
+}
+
+.parositott-nev {
+  font-size: 0.95rem;
+  color: #ffffff;
+  font-weight: bold;
+  margin-top: 4px;
+}
+
+.azonnali-uzenet {
+  padding: 12px;
+  border-radius: 10px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.azonnali-uzenet.jo {
+  background: linear-gradient(90deg, #004d40 0%, #00b09b 100%);
+  border: 2px solid #00f5d4;
+  box-shadow: 0 0 16px rgba(0, 245, 212, 0.4);
+}
+
+.azonnali-uzenet.rossz {
+  background: linear-gradient(90deg, #590d22 0%, #d90429 100%);
+  border: 2px solid #ff4d6d;
+  box-shadow: 0 0 16px rgba(255, 77, 109, 0.4);
+}

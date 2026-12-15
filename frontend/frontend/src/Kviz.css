@@ -1,0 +1,58 @@
+.kviz-kep-keret {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  height: 260px;
+  max-width: 100%;
+  margin: 0 auto 1.2rem auto;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 3px solid #00d4ff;
+  background-color: #000833;
+  box-shadow: 0 0 20px rgba(0, 212, 255, 0.35);
+}
+
+.kviz-kep {
+  height: 100%;
+  width: auto;
+  max-width: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+.valaszok-racs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 1.5rem;
+}
+
+.valasz-gomb {
+  background: linear-gradient(135deg, #001875, #000c45);
+  color: #ffffff;
+  border: 2px solid #0066ff;
+  padding: 16px;
+  border-radius: 8px;
+  font-size: 1.05rem;
+  cursor: pointer;
+  text-align: left;
+  transition: all 0.25s;
+}
+
+.valasz-gomb:hover:not(:disabled) {
+  background: linear-gradient(135deg, #0033cc, #001875);
+  border-color: #00e5ff;
+  box-shadow: 0 0 14px rgba(0, 212, 255, 0.4);
+}
+
+.valasz-gomb.helyes {
+  background: linear-gradient(135deg, #004d40 0%, #00b09b 100%);
+  border-color: #00f5d4;
+  box-shadow: 0 0 18px rgba(0, 245, 212, 0.45);
+}
+
+.valasz-gomb.rossz {
+  background: linear-gradient(135deg, #590d22 0%, #d90429 100%);
+  border-color: #ff4d6d;
+  box-shadow: 0 0 18px rgba(255, 77, 109, 0.45);
+}
